@@ -1,0 +1,7 @@
+﻿type,object,details,action,mode
+Алерт Suricata,203.0.113.50,Log4j RCE attempt CVE-2021-44228,IP заблокирован (имитация),"VirusTotal: demo, Vulners: demo"
+Частые DNS-запросы,192.168.1.15,80 запросов за минуту,Проверить хост,"VirusTotal: demo, Vulners: demo"
+Плохая репутация,203.0.113.50,детектов VirusTotal: 12,IP заблокирован (имитация),"VirusTotal: demo, Vulners: demo"
+Уязвимость,CVE-2021-44228,CVSS 10.0,Обновить ПО,"VirusTotal: demo, Vulners: demo"
+Уязвимость,CVE-2023-38408,CVSS 9.8,Обновить ПО,"VirusTotal: demo, Vulners: demo"
+Уязвимость,CVE-2024-6387,CVSS 8.1,Обновить ПО,"VirusTotal: demo, Vulners: demo"
